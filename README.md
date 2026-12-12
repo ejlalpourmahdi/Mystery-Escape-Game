@@ -2,7 +2,7 @@
 
 ## Description
 
-Mystery Escape Game is a simple text-based adventure game developed using Python.
+Mystery Escape Game is a simple Text-based adventure game developed using Python.
 
 In this game, the player wakes up inside a locked room and must explore the available options, find a hidden key, and use it to unlock the door and escape.
 
