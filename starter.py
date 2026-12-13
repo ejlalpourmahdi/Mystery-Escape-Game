@@ -10,6 +10,7 @@ def show_intro():
 
 def play_room():
     has_key = False
+    inventory = []
 
     while True:
         print()
@@ -17,8 +18,9 @@ def play_room():
         print("1. Check the door")
         print("2. Look under the table")
         print("3. Look at the window")
+        print("4. Check your inventory")
 
-        choice = input("Choose 1, 2, or 3: ")
+        choice = input("Choose 1, 2, 3 or 4: ")
 
         if choice == "1":
             if has_key:
@@ -39,15 +41,23 @@ def play_room():
                 print()
                 print("You found a small key!")
                 has_key = True
+                inventory.append("small key")
 
         elif choice == "3":
             print()
             print("The window is too high to reach.")
 
+        elif choice == "4":
+            print()
+            print("Inventory:")
+            if not inventory:
+                print(" - (empty)")
+            for item in inventory:
+                print(f" - {item}")
         else:
             print()
             print("Invalid choice!")
-            print("Please choose 1, 2, or 3.")
+            print("Please choose 1, 2, 3 or 4.")
 
 
 def main():
